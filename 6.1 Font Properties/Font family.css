@@ -1,0 +1,36 @@
+#helvetica {
+    font-family: Helvetica, sans-serif;
+}
+
+#arial {
+    font-family: Arial, sans-serif;
+}
+
+#serif{
+    font-family: serif;
+}
+
+#sans-serif{
+    font-family: sans-serif;
+}
+
+#cursive {
+    font-family: cursive;
+}
+
+#monospace {
+    font-family: monospace;
+}
+
+#fantasy {
+    font-family: fantasy;
+}
+
+#h1{
+    
+font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
